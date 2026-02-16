@@ -22,10 +22,7 @@ fraud-streaming-pipeline/
 │  ├─ lgbm_model.joblib
 │  ├─ feature_columns.joblib
 │  ├─ freq_maps.joblib
-│  └─ metadata.json
-├─ data/
-│  └─ fraudTest.csv 
-   └─ fraudTrain.csv          
+│  └─ metadata.json       
 ├─ docker-compose.yml    
 ├─ notebooks
    ├─ model_training  
@@ -42,6 +39,8 @@ fraud-streaming-pipeline/
    └─ test-data/
       ├─ kafka_messages.txt
       └─ mysql_schema.txt
+   ├─ .gitignore
+   ├─ requirements.txt
 ```
 
 > **Important (Windows):** Run modules from the repo root using `python -m ...` (not `python src/consumer.py`),
