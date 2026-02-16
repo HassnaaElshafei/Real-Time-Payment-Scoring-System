@@ -1,0 +1,7 @@
+confluent-kafka
+mysql-connector-python
+pandas
+numpy
+joblib
+scikit-learn
+lightgbm
