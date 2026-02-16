@@ -1,0 +1,18 @@
+PS D:\fraud-streaming-pipeline> docker exec -it fraud-mysql mysql -uapp -papp123 -D fraud_db -e "SHOW CREATE TABLE transaction_scores\G"
+mysql: [Warning] Using a password on the command line interface can be insecure.
+*************************** 1. row ***************************
+       Table: transaction_scores
+Create Table: CREATE TABLE `transaction_scores` (
+  `id` bigint NOT NULL AUTO_INCREMENT,
+  `trans_num` varchar(64) DEFAULT NULL,
+  `trans_date_trans_time` varchar(32) DEFAULT NULL,
+  `amt` double DEFAULT NULL,
+  `merchant` varchar(255) DEFAULT NULL,
+  `category` varchar(128) DEFAULT NULL,
+  `state` varchar(16) DEFAULT NULL,
+  `score` double NOT NULL,
+  `pred` tinyint NOT NULL,
+  `created_at` timestamp NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `uniq_trans_num` (`trans_num`)
+) ENGINE=InnoDB AUTO_INCREMENT=119948 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci

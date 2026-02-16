@@ -1,0 +1,18 @@
+{
+  "model": "LightGBM",
+  "threshold_f2": 5.0075069546099176e-05,
+  "target": "is_fraud",
+  "high_card": [
+    "cc_num",
+    "city",
+    "job",
+    "zip"
+  ],
+  "low_card": [
+    "merchant",
+    "category",
+    "gender",
+    "state"
+  ],
+  "sanitize_regex": "[^0-9a-zA-Z_]+"
+}
